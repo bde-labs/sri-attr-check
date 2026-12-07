@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sri-attr-check"
+version = "0.1.0"
+description = "Check one saved HTML page's integrity attributes against saved asset bytes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Quality Assurance",
+]
+keywords = ["integrity", "sri", "html", "sha384", "subresource", "base64", "cors"]
+
+[project.scripts]
+sri-attr-check = "sri_attr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/sri-attr-check"
+Repository = "https://github.com/bde-labs/sri-attr-check"
+Issues = "https://github.com/bde-labs/sri-attr-check/issues"
+
+[tool.setuptools]
+packages = ["sri_attr_check"]
